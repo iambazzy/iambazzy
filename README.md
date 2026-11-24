@@ -55,16 +55,6 @@ I'm now building a **collection of free, open-source tools**: small, focused app
 
 ---
 
-### 📂 Client & side projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [kointools](https://github.com/iambazzy/crypto-tool) | Crypto analytics platform for valuations and realistic price expectations | Nuxt, Vue, Chart.js |
-| [Online pharmacy (API)](https://github.com/iambazzy/medicine-backend-nodejs) | E-commerce backend for ordering medicines: auth, uploads, rate limiting | Node.js, Express, MongoDB |
-| [Online pharmacy (PWA)](https://github.com/iambazzy/medicine-frontend-vuejs) | Mobile-first progressive web app for the same store | Vue, Vuetify, Vuex |
-
----
-
 ### ☕ Support my open-source work
 
 Every tool I publish is free. If one of them saved you time or trouble, you can help me keep building more:
