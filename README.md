@@ -16,49 +16,21 @@
 
 I'm a **full stack engineer with 8+ years of experience** shipping production apps end to end, from Python and Node.js backends to Vue and Nuxt frontends, and lately a lot of **AI-powered features**. I freelance with clients worldwide on Upwork.
 
-In my spare time I build **free, open-source developer tools**, with a focus on keeping developers safe as more of our code gets written by AI.
+I'm now building a **collection of free, open-source tools**: small, focused apps that solve real problems for developers and everyday users. Everything is free to use, and the code is open for anyone to learn from or improve.
 
-- 🔭 Working on **[installguard](https://github.com/iambazzy/installguard)**, which stops fake and AI-hallucinated packages before they're installed
-- 🤖 Interested in AI agents, developer tooling and software supply-chain security
+- 🛠️ Building open-source developer tools, one useful app at a time
+- 🤖 Interested in AI, developer tooling, automation and security
 - 🤝 Open to freelance projects and open-source collaboration
 - 📫 Fastest way to reach me: [mohammadbasit0404@gmail.com](mailto:mohammadbasit0404@gmail.com)
 
 ---
 
-### 🛡️ Featured project
+### 🚀 Open-source tools
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
-#### [installguard](https://github.com/iambazzy/installguard)
-
-**Check packages before you install them.**
-
-AI coding assistants sometimes suggest packages that don't exist, and attackers register those names with malware. installguard checks every `npm install` and `pip install` first and catches:
-
-- 🔴 packages that don't exist (AI hallucinations)
-- 🟠 typosquats like `axois` → `axios`
-- 🟠 brand-new packages with risky install scripts
-- 🟡 suspicious publisher changes
-
-Works as a CLI, a **Claude Code / AI agent hook** and a **GitHub Action**. Zero dependencies.
-
-```sh
-npm i -g installguard
-installguard npm install <package>
-```
-
-</td>
-<td width="45%" valign="top">
-
-<a href="https://github.com/iambazzy/installguard">
-<img src="https://raw.githubusercontent.com/iambazzy/installguard/main/docs/demo.svg" alt="installguard demo" width="100%">
-</a>
-
-</td>
-</tr>
-</table>
+| Tool | What it does | Status |
+|---|---|---|
+| 🛡️ [installguard](https://github.com/iambazzy/installguard) | Checks npm and PyPI packages before you install them, catching fake, typosquatted and AI-hallucinated ones | ![live](https://img.shields.io/badge/-live-22c55e?style=flat-square) |
+| 🧪 More on the way | New tools are in the works. ⭐ star or 👀 watch my repos to catch the next release | ![soon](https://img.shields.io/badge/-building-6366f1?style=flat-square) |
 
 ---
 
@@ -83,11 +55,10 @@ installguard npm install <package>
 
 ---
 
-### 📂 More projects
+### 📂 Client & side projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [installguard](https://github.com/iambazzy/installguard) | Safety check for npm and PyPI installs: catches fake, typosquatted and AI-hallucinated packages | Node.js |
 | [kointools](https://github.com/iambazzy/crypto-tool) | Crypto analytics platform for valuations and realistic price expectations | Nuxt, Vue, Chart.js |
 | [Online pharmacy (API)](https://github.com/iambazzy/medicine-backend-nodejs) | E-commerce backend for ordering medicines: auth, uploads, rate limiting | Node.js, Express, MongoDB |
 | [Online pharmacy (PWA)](https://github.com/iambazzy/medicine-frontend-vuejs) | Mobile-first progressive web app for the same store | Vue, Vuetify, Vuex |
@@ -96,7 +67,7 @@ installguard npm install <package>
 
 ### ☕ Support my open-source work
 
-Everything I publish here is free. If one of my tools saved you time or trouble, you can help me keep building:
+Every tool I publish is free. If one of them saved you time or trouble, you can help me keep building more:
 
 <a href="https://www.buymeacoffee.com/beestudio"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 
