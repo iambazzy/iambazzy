@@ -7,7 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-codewithbazzy.vercel.app-0f172a?style=flat-square&logo=vercel&logoColor=white)](https://codewithbazzy.vercel.app)
 [![Email](https://img.shields.io/badge/Email-mohammadbasit0404%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=5eead4)](mailto:mohammadbasit0404@gmail.com)
 [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-mohammad--basit-0f172a?style=flat-square&logo=stackoverflow&logoColor=f48024)](https://stackoverflow.com/users/9138850/mohammad-basit)
-[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-0f172a?style=flat-square&logo=buymeacoffee&logoColor=ffdd00)](https://www.buymeacoffee.com/beestudio)
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-0f172a?style=flat-square&logo=buymeacoffee&logoColor=ffdd00)](https://buymeacoffee.com/iambazzy)
 ![Open to work](https://img.shields.io/badge/Open%20to-freelance%20%26%20collabs-0f172a?style=flat-square&logo=handshake&logoColor=4ade80)
 
 </div>
@@ -69,7 +69,7 @@ I'm now building a **collection of free, open-source tools**: small, focused app
 
 Every tool I publish is free. If one of them saved you time or trouble, you can help me keep building more:
 
-<a href="https://www.buymeacoffee.com/beestudio"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
+<a href="https://buymeacoffee.com/iambazzy"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 
 Or simply ⭐ star a repo, because it helps other developers find it.
 
