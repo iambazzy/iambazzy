@@ -4,6 +4,7 @@
 
 <br>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-codewithbazzy.vercel.app-0f172a?style=flat-square&logo=vercel&logoColor=white)](https://codewithbazzy.vercel.app)
 [![Email](https://img.shields.io/badge/Email-mohammadbasit0404%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=5eead4)](mailto:mohammadbasit0404@gmail.com)
 [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-mohammad--basit-0f172a?style=flat-square&logo=stackoverflow&logoColor=f48024)](https://stackoverflow.com/users/9138850/mohammad-basit)
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-0f172a?style=flat-square&logo=buymeacoffee&logoColor=ffdd00)](https://www.buymeacoffee.com/beestudio)
