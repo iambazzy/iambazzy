@@ -30,6 +30,7 @@ I'm now building a **collection of free, open-source tools**: small, focused app
 | Tool | What it does | Status |
 |---|---|---|
 | 🛡️ [installguard](https://github.com/iambazzy/installguard) | Checks npm and PyPI packages before you install them, catching fake, typosquatted and AI-hallucinated ones | ![live](https://img.shields.io/badge/-live-22c55e?style=flat-square) |
+| 🤝 [mergeroom](https://github.com/iambazzy/mergeroom) | Real-time collaboration server: CRDT text sync over WebSockets, offline edits that merge, live cursors, a crash-safe write-ahead log and time-travel history | ![live](https://img.shields.io/badge/-live-22c55e?style=flat-square) |
 | 🔍 [whydid](https://github.com/iambazzy/whydid) | Causal debugger for Python. Record a run, ask why a value is what it is, and get the exact lines and branch decisions that produced it | ![live](https://img.shields.io/badge/-live-22c55e?style=flat-square) |
 | 🧬 [sqlproof](https://github.com/iambazzy/sqlproof) | Finds the tiny database where two plausible SQL queries disagree, then settles which you meant with one plain-English question | ![live](https://img.shields.io/badge/-live-22c55e?style=flat-square) |
 | 🧪 More on the way | New tools are in the works. ⭐ star or 👀 watch my repos to catch the next release | ![soon](https://img.shields.io/badge/-building-6366f1?style=flat-square) |
@@ -38,16 +39,22 @@ I'm now building a **collection of free, open-source tools**: small, focused app
 #### ✨ Featured
 
 <p align="center">
-  <a href="https://github.com/iambazzy/whydid"><img src="https://raw.githubusercontent.com/iambazzy/whydid/main/docs/assets/banner.svg" alt="whydid: ask your program why" width="100%"></a>
+  <a href="https://github.com/iambazzy/whydid"><img src="https://raw.githubusercontent.com/iambazzy/whydid/main/docs/assets/banner.png" alt="whydid: ask your program why" width="100%"></a>
 </p>
 
 **whydid** traces any value in a Python run back to the lines and decisions that caused it, using dynamic slicing, with explanations whose claims are verified against the recording. Includes a `pytest --whydid` plugin that explains failures.
 
 <p align="center">
-  <a href="https://github.com/iambazzy/sqlproof"><img src="https://raw.githubusercontent.com/iambazzy/sqlproof/main/docs/assets/banner.svg" alt="sqlproof: two queries, one tiny database that tells them apart" width="100%"></a>
+  <a href="https://github.com/iambazzy/sqlproof"><img src="https://raw.githubusercontent.com/iambazzy/sqlproof/main/docs/assets/banner.png" alt="sqlproof: two queries, one tiny database that tells them apart" width="100%"></a>
 </p>
 
 **sqlproof** uses differential testing and delta-debugging to turn "these two queries look the same" into a 1 to 3 row counterexample, and resolves the ambiguity in about log₂ n questions. Benchmarked on 20 ground-truth cases with zero false positives.
+
+<p align="center">
+  <a href="https://github.com/iambazzy/mergeroom"><img src="https://raw.githubusercontent.com/iambazzy/mergeroom/main/docs/assets/banner.png" alt="mergeroom: a real-time collaborative editing server built on a CRDT" width="100%"></a>
+</p>
+
+**mergeroom** is the backend of a collaborative editor, built from scratch: a sequence CRDT, a WebSocket sync server with an fsynced write-ahead log that survives `kill -9`, offline-first merging, live carets and version history. Fuzz-tested for convergence, with a real-browser test suite.
 
 ---
 
