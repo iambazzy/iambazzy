@@ -33,7 +33,8 @@ I'm now building a **collection of free, open-source tools**: small, focused app
 | 🤝 [mergeroom](https://github.com/iambazzy/mergeroom) | Real-time collaboration server: CRDT text sync over WebSockets, offline edits that merge, live cursors, a crash-safe write-ahead log and time-travel history | ![live](https://img.shields.io/badge/-live-22c55e?style=flat-square) |
 | 🔍 [whydid](https://github.com/iambazzy/whydid) | Causal debugger for Python. Record a run, ask why a value is what it is, and get the exact lines and branch decisions that produced it | ![live](https://img.shields.io/badge/-live-22c55e?style=flat-square) |
 | 🧬 [sqlproof](https://github.com/iambazzy/sqlproof) | Finds the tiny database where two plausible SQL queries disagree, then settles which you meant with one plain-English question | ![live](https://img.shields.io/badge/-live-22c55e?style=flat-square) |
-| 🧪 More on the way | New tools are in the works. ⭐ star or 👀 watch my repos to catch the next release | ![soon](https://img.shields.io/badge/-building-6366f1?style=flat-square) |
+| 🧪 [evalsmith](https://github.com/iambazzy/evalsmith) | Turns a real bug-fix commit into a coding-eval task that is proven solvable (tests fail before, pass after, flaky ones removed), then grades any agent's patch out of 100 | ![live](https://img.shields.io/badge/-live-22c55e?style=flat-square) |
+| 🚧 More on the way | New tools are in the works. ⭐ star or 👀 watch my repos to catch the next release | ![soon](https://img.shields.io/badge/-building-6366f1?style=flat-square) |
 
 
 #### ✨ Featured
@@ -55,6 +56,12 @@ I'm now building a **collection of free, open-source tools**: small, focused app
 </p>
 
 **mergeroom** is the backend of a collaborative editor, built from scratch: a sequence CRDT, a WebSocket sync server with an fsynced write-ahead log that survives `kill -9`, offline-first merging, live carets and version history. Fuzz-tested for convergence, with a real-browser test suite.
+
+<p align="center">
+  <a href="https://github.com/iambazzy/evalsmith"><img src="https://raw.githubusercontent.com/iambazzy/evalsmith/main/docs/assets/banner.png" alt="evalsmith: forge verified coding-eval tasks from real bug fixes" width="100%"></a>
+</p>
+
+**evalsmith** takes a git repo and the commit that fixed a bug, and builds a coding-eval task that has been proven solvable: the new tests fail on the parent commit and pass with the fix, three runs each, with flaky tests dropped. It then grades any agent's patch out of 100 for correctness, focus and scope. Zero runtime dependencies, strict types, 54 tests.
 
 ---
 
